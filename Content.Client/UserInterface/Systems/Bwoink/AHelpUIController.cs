@@ -343,7 +343,7 @@ public sealed class AdminAHelpUIHandler : IAHelpUIHandler
 
     public BwoinkWindow? Window;
     public WindowRoot? WindowRoot;
-    public IClydeWindow? ClydeWindow;
+    public IRobustWindow? ClydeWindow;
     public BwoinkControl? Control;
 
     public void Receive(SharedBwoinkSystem.BwoinkTextMessage message)

@@ -45,7 +45,7 @@ public sealed partial class AdminLogsEui : BaseEui
 
     private WindowRoot? Root { get; set; }
 
-    private IClydeWindow? ClydeWindow { get; set; }
+    private IRobustWindow? ClydeWindow { get; set; }
 
     private AdminLogsWindow? LogsWindow { get; set; }
 
