@@ -29,7 +29,7 @@ public sealed class ReturnToBodyEui : BaseEui
 
     public override void Opened()
     {
-        IoCManager.Resolve<IClyde>().RequestWindowAttention();
+        IoCManager.Resolve<IWindowManager>().RequestWindowAttention();
         _menu.OpenCentered();
     }
 

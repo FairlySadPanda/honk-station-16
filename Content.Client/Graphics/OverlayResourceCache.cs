@@ -14,11 +14,11 @@ public sealed class OverlayResourceCache<T> : IDisposable where T : class, IDisp
     /// Get the data for a specific viewport, creating a new entry if necessary.
     /// </summary>
     /// <remarks>
-    /// The cached data may be cleared at any time if <see cref="IClydeViewport.ClearCachedResources"/> gets invoked.
+    /// The cached data may be cleared at any time if <see cref="IViewport.ClearCachedResources"/> gets invoked.
     /// </remarks>
     /// <param name="viewport">The viewport for which to retrieve cached data.</param>
     /// <param name="factory">A delegate used to create the cached data, if necessary.</param>
-    public T GetForViewport(IClydeViewport viewport, Func<IClydeViewport, T> factory)
+    public T GetForViewport(IViewport viewport, Func<IViewport, T> factory)
     {
         return GetForViewport(viewport, out _, factory);
     }
@@ -27,12 +27,12 @@ public sealed class OverlayResourceCache<T> : IDisposable where T : class, IDisp
     /// Get the data for a specific viewport, creating a new entry if necessary.
     /// </summary>
     /// <remarks>
-    /// The cached data may be cleared at any time if <see cref="IClydeViewport.ClearCachedResources"/> gets invoked.
+    /// The cached data may be cleared at any time if <see cref="IViewport.ClearCachedResources"/> gets invoked.
     /// </remarks>
     /// <param name="viewport">The viewport for which to retrieve cached data.</param>
     /// <param name="wasCached">True if the data was pulled from cache, false if it was created anew.</param>
     /// <param name="factory">A delegate used to create the cached data, if necessary.</param>
-    public T GetForViewport(IClydeViewport viewport, out bool wasCached, Func<IClydeViewport, T> factory)
+    public T GetForViewport(IViewport viewport, out bool wasCached, Func<IViewport, T> factory)
     {
         if (_cache.TryGetValue(viewport.Id, out var entry))
         {
@@ -45,7 +45,7 @@ public sealed class OverlayResourceCache<T> : IDisposable where T : class, IDisp
         entry = new CacheEntry
         {
             Data = factory(viewport),
-            Viewport = new WeakReference<IClydeViewport>(viewport),
+            Viewport = new WeakReference<IViewport>(viewport),
         };
         _cache.Add(viewport.Id, entry);
 
@@ -85,6 +85,6 @@ public sealed class OverlayResourceCache<T> : IDisposable where T : class, IDisp
     private struct CacheEntry
     {
         public T Data;
-        public WeakReference<IClydeViewport> Viewport;
+        public WeakReference<IViewport> Viewport;
     }
 }

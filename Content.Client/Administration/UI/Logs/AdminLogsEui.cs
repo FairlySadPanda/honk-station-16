@@ -15,7 +15,7 @@ namespace Content.Client.Administration.UI.Logs;
 [UsedImplicitly]
 public sealed partial class AdminLogsEui : BaseEui
 {
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
     [Dependency] private IUserInterfaceManager _uiManager = default!;
     [Dependency] private IFileDialogManager _dialogManager = default!;
     [Dependency] private ILogManager _log = default!;
@@ -45,7 +45,7 @@ public sealed partial class AdminLogsEui : BaseEui
 
     private WindowRoot? Root { get; set; }
 
-    private IClydeWindow? ClydeWindow { get; set; }
+    private IRobustWindow? ClydeWindow { get; set; }
 
     private AdminLogsWindow? LogsWindow { get; set; }
 

@@ -21,12 +21,12 @@ namespace Content.Client.Viewport
     /// </summary>
     public sealed partial class ScalingViewport : Control, IViewportControl
     {
-        [Dependency] private IClyde _clyde = default!;
+        [Dependency] private IWindowManager _clyde = default!;
         [Dependency] private IEntityManager _entityManager = default!;
         [Dependency] private IInputManager _inputManager = default!;
 
         // Internal viewport creation is deferred.
-        private IClydeViewport? _viewport;
+        private IViewport? _viewport;
         private IEye? _eye;
         private Vector2i _viewportSize;
         private int _curRenderScale;

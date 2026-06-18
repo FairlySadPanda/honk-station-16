@@ -20,7 +20,7 @@ namespace Content.Client.Sprite;
 public sealed partial class ContentSpriteSystem : EntitySystem
 {
     [Dependency] private IClientAdminManager _adminManager = default!;
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IResourceManager _resManager = default!;
     [Dependency] private IUserInterfaceManager _ui = default!;

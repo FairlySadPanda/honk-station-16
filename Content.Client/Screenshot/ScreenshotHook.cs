@@ -18,7 +18,7 @@ namespace Content.Client.Screenshot
         private static readonly ResPath BaseScreenshotPath = new("/Screenshots");
 
         [Dependency] private IInputManager _inputManager = default!;
-        [Dependency] private IClyde _clyde = default!;
+        [Dependency] private IWindowManager _clyde = default!;
         [Dependency] private IResourceManager _resourceManager = default!;
         [Dependency] private IStateManager _stateManager = default!;
 

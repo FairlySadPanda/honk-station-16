@@ -20,7 +20,7 @@ public sealed partial class GasTileDangerousTemperatureOverlay : Overlay
 
     [Dependency] private IEntityManager _entManager = default!;
     [Dependency] private IMapManager _mapManager = default!;
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
 
     private GasTileOverlaySystem? _gasTileOverlay;
     private readonly SharedTransformSystem _xformSys;
