@@ -9,7 +9,7 @@ namespace Content.Client.GameTicking.Managers;
 public sealed partial class TitleWindowManager
 {
     [Dependency] private IBaseClient _client = default!;
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private IGameController _gameController = default!;
 

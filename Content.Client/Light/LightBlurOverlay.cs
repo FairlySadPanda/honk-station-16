@@ -11,7 +11,7 @@ public sealed partial class LightBlurOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.BeforeLighting;
 
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
     [Dependency] private IOverlayManager _overlay = default!;
 
     public const int ContentZIndex = TileEmissionOverlay.ContentZIndex + 1;

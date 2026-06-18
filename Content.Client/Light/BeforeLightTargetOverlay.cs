@@ -11,7 +11,7 @@ public sealed partial class BeforeLightTargetOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.BeforeLighting;
 
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
 
     private readonly OverlayResourceCache<CachedResources> _resources = new();
 
@@ -52,7 +52,7 @@ public sealed partial class BeforeLightTargetOverlay : Overlay
             }, _clyde.GetClearColor(args.MapUid));
     }
 
-    internal CachedResources GetCachedForViewport(IClydeViewport viewport)
+    internal CachedResources GetCachedForViewport(IViewport viewport)
     {
         return _resources.GetForViewport(viewport,
             static _ => throw new InvalidOperationException(

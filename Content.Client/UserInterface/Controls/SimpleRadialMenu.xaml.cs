@@ -17,7 +17,7 @@ public sealed partial class SimpleRadialMenu : RadialMenu
 {
     private EntityUid? _attachMenuToEntity;
 
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
     [Dependency] private IEntityManager _entManager = default!;
     [Dependency] private IInputManager _inputManager = default!;
 

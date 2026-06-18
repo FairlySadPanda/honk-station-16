@@ -30,7 +30,7 @@ public sealed partial class GasTileHeatBlurOverlay : Overlay
     [Dependency] private IEntityManager _entManager = default!;
     [Dependency] private IMapManager _mapManager = default!;
     [Dependency] private IPrototypeManager _proto = default!;
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
     [Dependency] private IConfigurationManager _configManager = default!;
     [Dependency] private IResourceCache _resourceCache = default!;
 

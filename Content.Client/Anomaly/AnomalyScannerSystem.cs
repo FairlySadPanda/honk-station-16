@@ -10,7 +10,7 @@ namespace Content.Client.Anomaly;
 /// <inheritdoc cref="SharedAnomalyScannerSystem"/>
 public sealed partial class AnomalyScannerSystem : SharedAnomalyScannerSystem
 {
-    [Dependency] private IClyde _clyde = default!;
+    [Dependency] private IWindowManager _clyde = default!;
     [Dependency] private SpriteSystem _sprite = default!;
 
     private const float MaxHueDegrees = 360f;

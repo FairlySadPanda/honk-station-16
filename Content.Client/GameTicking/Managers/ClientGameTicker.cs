@@ -20,7 +20,7 @@ namespace Content.Client.GameTicking.Managers
     {
         [Dependency] private IStateManager _stateManager = default!;
         [Dependency] private IClientAdminManager _admin = default!;
-        [Dependency] private IClyde _clyde = default!;
+        [Dependency] private IWindowManager _clyde = default!;
         [Dependency] private IUserInterfaceManager _userInterfaceManager = default!;
 
         private Dictionary<NetEntity, Dictionary<ProtoId<JobPrototype>, int?>>  _jobsAvailable = new();

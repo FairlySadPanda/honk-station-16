@@ -17,7 +17,7 @@ namespace Content.Client.Hands
     {
         [Dependency] private IConfigurationManager _cfg = default!;
         [Dependency] private IInputManager _inputManager = default!;
-        [Dependency] private IClyde _clyde = default!;
+        [Dependency] private IWindowManager _clyde = default!;
         [Dependency] private IEntityManager _entMan = default!;
 
         private HandsSystem? _hands;

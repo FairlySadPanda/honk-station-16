@@ -31,7 +31,7 @@ namespace Content.Client.Cloning.UI
 
         public override void Opened()
         {
-            IoCManager.Resolve<IClyde>().RequestWindowAttention();
+            IoCManager.Resolve<IWindowManager>().RequestWindowAttention();
             _window.OpenCentered();
         }
 
